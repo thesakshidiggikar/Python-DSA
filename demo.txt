@@ -7,4 +7,3 @@ class Solution:
             shift = int(s[i])
             s[i] = chr(ord(s[i - 1]) + shift)
 
-        return "".join(s)
