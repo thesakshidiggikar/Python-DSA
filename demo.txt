@@ -25,6 +25,4 @@ class Solution:
                     # Mark visited cells
                     for r in range(i, r2 + 1):
                         for c in range(j, c2 + 1):
-                            land[r][c] = 0
-
-        return result
+                           
