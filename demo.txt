@@ -23,6 +23,6 @@ class Solution:
                     result.append([i, j, r2, c2])
 
                     # Mark visited cells
-                    for r in range(i, r2 + 1):
+                 
                     
                            
