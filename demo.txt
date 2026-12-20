@@ -22,7 +22,7 @@ class Solution:
                     # Store rectangle coordinates
                     result.append([i, j, r2, c2])
 
-                    # Mark visited cells
+       
                  
                     
                            
